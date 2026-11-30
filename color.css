@@ -4,3 +4,4 @@
 .color-edition .portrait-crop{width:99px;height:125px;overflow:hidden}.color-edition .portrait-crop img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:scale(1.65);transform-origin:50% 30%}@media(max-width:740px){.color-edition .portrait-crop{width:91px;height:116px}}@media(max-width:359px){.color-edition .portrait-crop{width:76px;height:100px}}
 
 .color-edition .hero>.tagline{background:transparent;font-size:15px}@media(max-width:740px){.color-edition .hero>.tagline{font-size:14px}}
+.color-edition .feature .art-plate{background:var(--yellow);border-radius:40% 55% 40% 50%;isolation:isolate}.color-edition .feature .art-plate .drawing{background:transparent;mix-blend-mode:multiply;border-radius:0}
