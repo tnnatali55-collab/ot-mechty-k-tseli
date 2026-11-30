@@ -6,3 +6,5 @@
 .color-edition .hero>.tagline{background:transparent;font-size:15px}@media(max-width:740px){.color-edition .hero>.tagline{font-size:14px}}
 .color-edition .feature .art-plate{background:var(--yellow);border-radius:40% 55% 40% 50%;isolation:isolate}.color-edition .feature .art-plate .drawing{background:transparent;mix-blend-mode:multiply;border-radius:0}
 .color-edition .game .motto{background:transparent;border:0;box-shadow:none;color:var(--forest)}
+
+.color-edition .game .motto:after{background-image:url("ink-line-coral.svg");opacity:1}
